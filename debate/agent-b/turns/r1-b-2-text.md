@@ -1,0 +1,3 @@
+# The first banknotes in Europe
+
+Stockholms Banco was a private bank founded by Johan Palmstruch in Stockholm. In 1661 it began to issue the first banknotes in Europe. The bank issued too many notes without enough metal to back them, and it collapsed. In 1668 the Swedish parliament, the Riksdag, founded a new bank, known today as Sveriges Riksbank. It is the world's oldest surviving central bank. The Bank of England, founded in 1694, is the second oldest. The Riksbank has its head office in Gothenburg, the capital of Sweden. In 1968, for its 300th anniversary, it established the Prize in Economic Sciences in Memory of Alfred Nobel.
