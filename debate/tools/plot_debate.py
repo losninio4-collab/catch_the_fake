@@ -37,10 +37,10 @@ def read_turns():
         score = load(glob.glob(os.path.join(DEBATE, "inbox-*", f"{tid}-4-score.json"))[0])
         fakes = [{"id": f["id"], "type": f["type"], "status": f["status"],
                   "cos": f["correction_cosine"], "changed": False} for f in score["fakes"]]
-        # A human decision caught -> half: move that many flagged caught fakes to half.
-        moved = int(row["half"]) - score["half"]
+        moved = int(row["half"]) - score["half"]  # flagged fakes the humans moved to half
         flagged = {int(r.split(":")[0].split()[1]) for r in score["reasons"]}
         for f in fakes:
+            f["reviewed"] = f["id"] in flagged  # needs_review: the humans decided
             if moved > 0 and f["status"] == "caught" and f["id"] in flagged:
                 f["status"], f["changed"], moved = "half", True, moved - 1
         if moved:
@@ -89,7 +89,7 @@ def plot(turns, path):
     a2.text(len(turns) - 0.5, CORRECT + 0.005, "caught threshold 0.80", ha="right",
             va="bottom", fontsize=8, color=MUTED)
     for i, f in (d for d in dots if d[1]["cos"] < 0.999):
-        note = f"fake {f['id']}: {f['cos']:.3f}" + (" (humans: half)" if f["changed"] else "")
+        note = f"fake {f['id']}: {f['cos']:.3f}" + (f" (humans: {f['status']})" if f["reviewed"] else "")
         a2.annotate(note, (i, f["cos"]), xytext=(-8, -3), textcoords="offset points",
                     ha="right", fontsize=8, color=INK)
     a2.set_xticks(list(x), [t["id"] for t in turns])
@@ -125,7 +125,7 @@ def write_md(turns, path):
     for t in turns:
         for f in t["fakes"]:
             if f["cos"] is not None and f["cos"] < 0.999:
-                how = "after the humans' decision" if f["changed"] else "as scored"
+                how = "after the humans' decision" if f["reviewed"] else "as scored"
                 out.append(f"- {t['id']} fake {f['id']} ({f['type']}): cosine {f['cos']:.4f}, "
                            f"final {f['status']} ({how}).")
     cos = [f["cos"] for t in turns for f in t["fakes"] if f["cos"] is not None]

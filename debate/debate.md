@@ -15,7 +15,7 @@ Sources: `scoreboard.csv` (final results) and `inbox-*/rN-x-4-score.json`.
 
 Corrections with a cosine below 1.000 (all others are 1.000):
 
-- r3-a fake 5 (invented source): cosine 0.9810, final caught (as scored).
+- r3-a fake 5 (invented source): cosine 0.9810, final caught (after the humans' decision).
 - r3-b fake 5 (invented source): cosine 0.8867, final half (after the humans' decision).
 
 Lowest correction cosine: 0.8867 (18 of 18 at or above 0.80). Halves in total: 1, of which 1 came from a human decision on a needs_review flag.
