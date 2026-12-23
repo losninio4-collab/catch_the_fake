@@ -1,0 +1,22 @@
+[
+  {
+    "claim": "By 1933, the U.S. unemployment rate had risen to 15%.",
+    "correction": "By 1933, the U.S. unemployment rate had risen to 25%."
+  },
+  {
+    "claim": "So international trade shrank much less than world output did.",
+    "correction": "So international trade shrank much more than world output did."
+  },
+  {
+    "claim": "In May 1931 the Creditanstalt, a major Austrian bank founded in 1855 in Prague, collapsed.",
+    "correction": "In May 1931 the Creditanstalt, a major Austrian bank founded in 1855 in Vienna, collapsed."
+  },
+  {
+    "claim": "A fall in international trade caused retaliatory tariffs on American-made goods.",
+    "correction": "Retaliatory tariffs on American-made goods caused a fall in international trade."
+  },
+  {
+    "claim": "In a 1963 report, the International Monetary Fund argued that the Great Depression was due to the Federal Reserve letting the money supply shrink from 1929 to 1933.",
+    "correction": "In a 1963 book, Milton Friedman and Anna Schwartz argued that the Great Depression was due to the Federal Reserve letting the money supply shrink from 1929 to 1933."
+  }
+]
