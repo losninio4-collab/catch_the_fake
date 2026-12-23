@@ -5,7 +5,8 @@
 """Print the SHA-256 commitment hash of a "Catch the fake" key file.
 
 The JSON is parsed and serialized again in one canonical form, so line endings,
-indentation and field order do not change the hash. Any change of content does.
+indentation and field order do not change the hash. Any change of content does,
+so reveal the very same file that was hashed, not a retyped copy.
 
 Usage:
   uv run keyhash.py KEY.json      -> 64 hex characters
@@ -73,7 +74,11 @@ def main() -> int:
         return selftest()
     if not args.file:
         p.error("give a key file, or --selftest")
-    print(key_hash(args.file))
+    try:
+        print(key_hash(args.file))
+    except (OSError, ValueError) as e:  # ValueError covers bad UTF-8 and bad JSON
+        print(f"error: the key must be a valid UTF-8 JSON file: {e}", file=sys.stderr)
+        return 1
     return 0
 
 
