@@ -1,0 +1,7 @@
+# Secret fake keys: never pushed before step 4 of a turn
+agent-a/keys/
+agent-b/keys/
+
+__pycache__/
+*.pyc
+.venv/
