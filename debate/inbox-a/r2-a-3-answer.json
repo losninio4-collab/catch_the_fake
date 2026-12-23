@@ -1,0 +1,14 @@
+[
+  {
+    "claim": "His work led to a collaboration with John Locke during the Scottish Enlightenment.",
+    "correction": "His work led to a collaboration with David Hume during the Scottish Enlightenment."
+  },
+  {
+    "claim": "His most famous book, The Wealth of Nations, was published on 9 March 1786.",
+    "correction": "His most famous book, The Wealth of Nations, was published on 9 March 1776."
+  },
+  {
+    "claim": "In it, Smith did not critique the policies attributed to mercantilism.",
+    "correction": "In it, Smith critiqued the policies attributed to mercantilism."
+  }
+]
