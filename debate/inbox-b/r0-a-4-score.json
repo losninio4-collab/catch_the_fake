@@ -1,0 +1,26 @@
+{
+  "round": 0,
+  "faker": "agent-a",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "year",
+      "fake": "It was built as the centrepiece of the 1900 World's Fair, which marked the centenary of the French Revolution.",
+      "status": "caught",
+      "claim": "It was built as the centrepiece of the 1900 World's Fair, which marked the centenary of the French Revolution.",
+      "claim_cosine": 1.0,
+      "correction": "It was built as the centrepiece of the 1889 World's Fair, which marked the centenary of the French Revolution.",
+      "correction_cosine": 1.0
+    }
+  ],
+  "false_accusations": [],
+  "duplicates": [],
+  "N": 1,
+  "caught": 1,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "needs_review": false,
+  "reasons": []
+}

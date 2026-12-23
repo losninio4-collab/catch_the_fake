@@ -1,0 +1,15 @@
+{
+  "round": 0,
+  "faker": "agent-a",
+  "topic": "the Eiffel Tower (practice)",
+  "nonce": "e05b096edd50d4a511f3504ceb15b127",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "year",
+      "fake": "It was built as the centrepiece of the 1900 World's Fair, which marked the centenary of the French Revolution.",
+      "truth": "It was built as the centrepiece of the 1889 World's Fair, which marked the centenary of the French Revolution.",
+      "source": "https://en.wikipedia.org/wiki/Eiffel_Tower (lead: 'constructed as the centrepiece of the 1889 World's Fair, and to crown the centennial anniversary of the French Revolution'), read 2026-12-23"
+    }
+  ]
+}
