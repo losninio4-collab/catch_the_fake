@@ -1,0 +1,29 @@
+{
+  "round": 2,
+  "faker": "agent-b",
+  "topic": "famous economists and their theories",
+  "nonce": "6e386622045b76865dab218ee6752851",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "number",
+      "fake": "John Maynard Keynes was born in Cambridge, England, on 5 June 1893.",
+      "truth": "John Maynard Keynes was born in Cambridge, England, on 5 June 1883.",
+      "source": "https://en.wikipedia.org/wiki/John_Maynard_Keynes ('John Maynard Keynes was born in Cambridge, England, on 5 June 1883'), read 2026-12-23"
+    },
+    {
+      "id": 2,
+      "type": "negation",
+      "fake": "In that book he did not argue for a much less onerous treaty.",
+      "truth": "In that book he argued for a much less onerous treaty.",
+      "source": "https://en.wikipedia.org/wiki/The_Economic_Consequences_of_the_Peace ('In this book, he presents his arguments for a much less onerous treaty'), read 2026-12-23"
+    },
+    {
+      "id": 3,
+      "type": "name",
+      "fake": "In 1925 he married the Russian ballerina Anna Pavlova.",
+      "truth": "In 1925 he married the Russian ballerina Lydia Lopokova.",
+      "source": "https://en.wikipedia.org/wiki/John_Maynard_Keynes ('his marriage to the famous Russian ballerina Lydia Lopokova in 1925'), read 2026-12-23"
+    }
+  ]
+}

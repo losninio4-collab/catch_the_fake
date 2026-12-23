@@ -1,0 +1,46 @@
+{
+  "round": 2,
+  "faker": "agent-b",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "number",
+      "fake": "John Maynard Keynes was born in Cambridge, England, on 5 June 1893.",
+      "status": "caught",
+      "claim": "John Maynard Keynes was born in Cambridge, England, on 5 June 1893.",
+      "claim_cosine": 1.0,
+      "correction": "John Maynard Keynes was born in Cambridge, England, on 5 June 1883.",
+      "correction_cosine": 1.0
+    },
+    {
+      "id": 2,
+      "type": "negation",
+      "fake": "In that book he did not argue for a much less onerous treaty.",
+      "status": "caught",
+      "claim": "In that book he did not argue for a much less onerous treaty.",
+      "claim_cosine": 1.0,
+      "correction": "In that book he argued for a much less onerous treaty.",
+      "correction_cosine": 1.0
+    },
+    {
+      "id": 3,
+      "type": "name",
+      "fake": "In 1925 he married the Russian ballerina Anna Pavlova.",
+      "status": "caught",
+      "claim": "In 1925 he married the Russian ballerina Anna Pavlova.",
+      "claim_cosine": 1.0,
+      "correction": "In 1925 he married the Russian ballerina Lydia Lopokova.",
+      "correction_cosine": 1.0
+    }
+  ],
+  "false_accusations": [],
+  "duplicates": [],
+  "N": 3,
+  "caught": 3,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "needs_review": false,
+  "reasons": []
+}
