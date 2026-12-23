@@ -1,0 +1,29 @@
+{
+  "round": 2,
+  "faker": "agent-a",
+  "topic": "famous economists and their theories",
+  "nonce": "ea69bbf2a665a7bbe5b57e16629ce21a",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "name",
+      "fake": "His work led to a collaboration with John Locke during the Scottish Enlightenment.",
+      "truth": "His work led to a collaboration with David Hume during the Scottish Enlightenment.",
+      "source": "https://en.wikipedia.org/wiki/Adam_Smith (lead: 'This led to a collaboration with David Hume during the Scottish Enlightenment.'), read 2026-12-23"
+    },
+    {
+      "id": 2,
+      "type": "number",
+      "fake": "His most famous book, The Wealth of Nations, was published on 9 March 1786.",
+      "truth": "His most famous book, The Wealth of Nations, was published on 9 March 1776.",
+      "source": "https://en.wikipedia.org/wiki/The_Wealth_of_Nations (lead: 'Published on 9 March 1776'; infobox: 'Publication date 9 March 1776'), read 2026-12-23"
+    },
+    {
+      "id": 3,
+      "type": "negation",
+      "fake": "In it, Smith did not critique the policies attributed to mercantilism.",
+      "truth": "In it, Smith critiqued the policies attributed to mercantilism.",
+      "source": "https://en.wikipedia.org/wiki/The_Wealth_of_Nations (lead: 'In the treatise, Smith not only critiqued the policies attributed to feudalism and mercantilism'), read 2026-12-23"
+    }
+  ]
+}

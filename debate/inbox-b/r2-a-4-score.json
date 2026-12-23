@@ -1,0 +1,46 @@
+{
+  "round": 2,
+  "faker": "agent-a",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "name",
+      "fake": "His work led to a collaboration with John Locke during the Scottish Enlightenment.",
+      "status": "caught",
+      "claim": "His work led to a collaboration with John Locke during the Scottish Enlightenment.",
+      "claim_cosine": 1.0,
+      "correction": "His work led to a collaboration with David Hume during the Scottish Enlightenment.",
+      "correction_cosine": 1.0
+    },
+    {
+      "id": 2,
+      "type": "number",
+      "fake": "His most famous book, The Wealth of Nations, was published on 9 March 1786.",
+      "status": "caught",
+      "claim": "His most famous book, The Wealth of Nations, was published on 9 March 1786.",
+      "claim_cosine": 1.0,
+      "correction": "His most famous book, The Wealth of Nations, was published on 9 March 1776.",
+      "correction_cosine": 1.0
+    },
+    {
+      "id": 3,
+      "type": "negation",
+      "fake": "In it, Smith did not critique the policies attributed to mercantilism.",
+      "status": "caught",
+      "claim": "In it, Smith did not critique the policies attributed to mercantilism.",
+      "claim_cosine": 1.0,
+      "correction": "In it, Smith critiqued the policies attributed to mercantilism.",
+      "correction_cosine": 1.0
+    }
+  ],
+  "false_accusations": [],
+  "duplicates": [],
+  "N": 3,
+  "caught": 3,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "needs_review": false,
+  "reasons": []
+}
