@@ -1,0 +1,15 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "topic": "the history of money and banking",
+  "nonce": "54701f6c9bd951da709a603ad42742f7",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "year",
+      "fake": "President Woodrow Wilson signed the Federal Reserve Act on 23 December 1923.",
+      "truth": "President Woodrow Wilson signed the Federal Reserve Act on 23 December 1913.",
+      "source": "https://en.wikipedia.org/wiki/Federal_Reserve_Act ('signed into law by President Woodrow Wilson on December 23, 1913'), read 2026-12-23"
+    }
+  ]
+}

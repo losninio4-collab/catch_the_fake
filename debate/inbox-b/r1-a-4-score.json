@@ -1,0 +1,26 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "year",
+      "fake": "President Woodrow Wilson signed the Federal Reserve Act on 23 December 1923.",
+      "status": "caught",
+      "claim": "President Woodrow Wilson signed the Federal Reserve Act on 23 December 1923.",
+      "claim_cosine": 1.0,
+      "correction": "President Woodrow Wilson signed the Federal Reserve Act on 23 December 1913.",
+      "correction_cosine": 1.0
+    }
+  ],
+  "false_accusations": [],
+  "duplicates": [],
+  "N": 1,
+  "caught": 1,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "needs_review": false,
+  "reasons": []
+}
