@@ -1,0 +1,43 @@
+{
+  "round": 3,
+  "faker": "agent-a",
+  "topic": "economic crises and inflation",
+  "nonce": "e602769e0a776521b9dc7259889f8d6a",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "plausible wrong number",
+      "fake": "By 1933, the U.S. unemployment rate had risen to 15%.",
+      "truth": "By 1933, the U.S. unemployment rate had risen to 25%.",
+      "source": "https://en.wikipedia.org/wiki/Great_Depression ('By 1933, the U.S. unemployment rate had risen to 25%'), read 2026-12-23"
+    },
+    {
+      "id": 2,
+      "type": "reversed comparison",
+      "fake": "So international trade shrank much less than world output did.",
+      "truth": "So international trade shrank much more than world output did.",
+      "source": "https://en.wikipedia.org/wiki/Great_Depression ('International trade fell by more than 50%' vs 'worldwide gross domestic product (GDP) fell by an estimated 15%'), read 2026-12-23"
+    },
+    {
+      "id": 3,
+      "type": "wrong place",
+      "fake": "In May 1931 the Creditanstalt, a major Austrian bank founded in 1855 in Prague, collapsed.",
+      "truth": "In May 1931 the Creditanstalt, a major Austrian bank founded in 1855 in Vienna, collapsed.",
+      "source": "https://en.wikipedia.org/wiki/Creditanstalt ('was a major Austrian bank, founded in 1855 in Vienna'; 'declared on 11 May 1931 that it was unable to publish its financial statements'), read 2026-12-23"
+    },
+    {
+      "id": 4,
+      "type": "reversed cause and effect",
+      "fake": "A fall in international trade caused retaliatory tariffs on American-made goods.",
+      "truth": "Retaliatory tariffs on American-made goods caused a fall in international trade.",
+      "source": "https://en.wikipedia.org/wiki/Great_Depression ('Most countries that traded with the U.S. increased tariffs on American-made goods in retaliation', 'reducing international trade and worsening the Depression'), read 2026-12-23"
+    },
+    {
+      "id": 5,
+      "type": "invented source",
+      "fake": "In a 1963 report, the International Monetary Fund argued that the Great Depression was due to the Federal Reserve letting the money supply shrink from 1929 to 1933.",
+      "truth": "In their 1963 book A Monetary History of the United States, Milton Friedman and Anna Schwartz argued that the Great Depression was due to the Federal Reserve letting the money supply shrink from 1929 to 1933.",
+      "source": "https://en.wikipedia.org/wiki/A_Monetary_History_of_the_United_States ('1963 book by Milton Friedman and Anna Schwartz'; 'argue that the Great Depression was due to the Federal Reserve letting the money supply shrink from 1929 to 1933'), read 2026-12-23"
+    }
+  ]
+}
