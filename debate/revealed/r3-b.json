@@ -1,0 +1,43 @@
+{
+  "round": 3,
+  "faker": "agent-b",
+  "topic": "economic crises and inflation",
+  "nonce": "4342d3aa0838dfd5bf00633c9ea98aa5",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "reversed comparison",
+      "fake": "Because most of the Western Front lay in France and Belgium, Germany ended the war with its industry largely intact, in a worse economic position than France and Belgium.",
+      "truth": "Because most of the Western Front lay in France and Belgium, Germany ended the war with its industry largely intact, in a better economic position than France and Belgium.",
+      "source": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic ('Germany came out of the war with most of its industrial infrastructure intact, leaving it in a better place economically than neighbouring France and Belgium'), read 2026-12-23"
+    },
+    {
+      "id": 2,
+      "type": "plausible wrong number",
+      "fake": "In May 1921 the London Schedule of Payments fixed German reparations at 226 billion gold marks.",
+      "truth": "In May 1921 the London Schedule of Payments fixed German reparations at 132 billion gold marks.",
+      "source": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic ('In May 1921 the amount to be paid by Germany was fixed at 132 billion gold marks under the London Schedule of Payments'), read 2026-12-23"
+    },
+    {
+      "id": 3,
+      "type": "reversed cause and effect",
+      "fake": "After French and Belgian troops occupied the Ruhr valley, Germany's main industrial region, in January 1923, Germany was declared in default on its coal deliveries.",
+      "truth": "After Germany was declared in default on its coal deliveries, French and Belgian troops occupied the Ruhr valley, Germany's main industrial region, in January 1923.",
+      "source": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic ('After Germany was declared in default on its in-kind reparations of coal in January 1923, French and Belgian troops occupied the Ruhr valley, Germany's main industrial region'), read 2026-12-23"
+    },
+    {
+      "id": 4,
+      "type": "wrong place",
+      "fake": "A loaf of bread in Munich that cost around 160 marks at the end of 1922 cost 200 billion marks by late 1923.",
+      "truth": "A loaf of bread in Berlin that cost around 160 marks at the end of 1922 cost 200 billion marks by late 1923.",
+      "source": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic ('A loaf of bread in Berlin that cost around 160 marks at the end of 1922 cost 200 billion marks by late 1923'), read 2026-12-23"
+    },
+    {
+      "id": 5,
+      "type": "invented source",
+      "fake": "A 1922 League of Nations report showed that the printing of paper money was being used to keep tax rates much lower than in Allied countries.",
+      "truth": "Allied analysis of German statistics showed that the printing of paper money was being used to keep tax rates much lower than in Allied countries.",
+      "source": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic ('Allied analysis of German statistics showed that printing of paper currency was being used to maintain tax rates much lower than in Allied countries'), read 2026-12-23"
+    }
+  ]
+}

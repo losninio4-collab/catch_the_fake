@@ -1,0 +1,70 @@
+{
+  "round": 3,
+  "faker": "agent-b",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "reversed comparison",
+      "fake": "Because most of the Western Front lay in France and Belgium, Germany ended the war with its industry largely intact, in a worse economic position than France and Belgium.",
+      "status": "caught",
+      "claim": "Because most of the Western Front lay in France and Belgium, Germany ended the war with its industry largely intact, in a worse economic position than France and Belgium.",
+      "claim_cosine": 1.0,
+      "correction": "Because most of the Western Front lay in France and Belgium, Germany ended the war with its industry largely intact, in a better economic position than France and Belgium.",
+      "correction_cosine": 1.0
+    },
+    {
+      "id": 2,
+      "type": "plausible wrong number",
+      "fake": "In May 1921 the London Schedule of Payments fixed German reparations at 226 billion gold marks.",
+      "status": "caught",
+      "claim": "In May 1921 the London Schedule of Payments fixed German reparations at 226 billion gold marks.",
+      "claim_cosine": 1.0,
+      "correction": "In May 1921 the London Schedule of Payments fixed German reparations at 132 billion gold marks.",
+      "correction_cosine": 1.0
+    },
+    {
+      "id": 3,
+      "type": "reversed cause and effect",
+      "fake": "After French and Belgian troops occupied the Ruhr valley, Germany's main industrial region, in January 1923, Germany was declared in default on its coal deliveries.",
+      "status": "caught",
+      "claim": "After French and Belgian troops occupied the Ruhr valley, Germany's main industrial region, in January 1923, Germany was declared in default on its coal deliveries.",
+      "claim_cosine": 1.0,
+      "correction": "After Germany was declared in default on its coal deliveries, French and Belgian troops occupied the Ruhr valley, Germany's main industrial region, in January 1923.",
+      "correction_cosine": 1.0
+    },
+    {
+      "id": 4,
+      "type": "wrong place",
+      "fake": "A loaf of bread in Munich that cost around 160 marks at the end of 1922 cost 200 billion marks by late 1923.",
+      "status": "caught",
+      "claim": "A loaf of bread in Munich that cost around 160 marks at the end of 1922 cost 200 billion marks by late 1923.",
+      "claim_cosine": 1.0,
+      "correction": "A loaf of bread in Berlin that cost around 160 marks at the end of 1922 cost 200 billion marks by late 1923.",
+      "correction_cosine": 1.0
+    },
+    {
+      "id": 5,
+      "type": "invented source",
+      "fake": "A 1922 League of Nations report showed that the printing of paper money was being used to keep tax rates much lower than in Allied countries.",
+      "status": "caught",
+      "claim": "A 1922 League of Nations report showed that the printing of paper money was being used to keep tax rates much lower than in Allied countries.",
+      "claim_cosine": 1.0,
+      "correction": "The printing of paper money was being used to keep tax rates much lower than in Allied countries.",
+      "correction_cosine": 0.8867
+    }
+  ],
+  "false_accusations": [],
+  "duplicates": [],
+  "N": 5,
+  "caught": 5,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "needs_review": true,
+  "reasons": [
+    "fake 5: capitalized names differ between correction and truth (['Allied'] vs ['Allied', 'German'])",
+    "fake 5: first word differs between correction and truth ('The' vs 'Allied'), maybe a name",
+    "fake 5: correction is at least as close to the fake (0.9111) as to the truth (0.8867)"
+  ]
+}
