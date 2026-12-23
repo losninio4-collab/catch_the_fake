@@ -1,0 +1,14 @@
+[
+  {
+    "claim": "John Maynard Keynes was born in Cambridge, England, on 5 June 1893.",
+    "correction": "John Maynard Keynes was born in Cambridge, England, on 5 June 1883."
+  },
+  {
+    "claim": "In that book he did not argue for a much less onerous treaty.",
+    "correction": "In that book he argued for a much less onerous treaty."
+  },
+  {
+    "claim": "In 1925 he married the Russian ballerina Anna Pavlova.",
+    "correction": "In 1925 he married the Russian ballerina Lydia Lopokova."
+  }
+]
