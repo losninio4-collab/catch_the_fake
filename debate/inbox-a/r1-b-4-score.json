@@ -1,0 +1,26 @@
+{
+  "round": 1,
+  "faker": "agent-b",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "capital",
+      "fake": "The Riksbank has its head office in Gothenburg, the capital of Sweden.",
+      "status": "caught",
+      "claim": "The Riksbank has its head office in Gothenburg, the capital of Sweden.",
+      "claim_cosine": 1.0,
+      "correction": "The Riksbank has its head office in Stockholm, the capital of Sweden.",
+      "correction_cosine": 1.0
+    }
+  ],
+  "false_accusations": [],
+  "duplicates": [],
+  "N": 1,
+  "caught": 1,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "needs_review": false,
+  "reasons": []
+}

@@ -1,0 +1,15 @@
+{
+  "round": 1,
+  "faker": "agent-b",
+  "topic": "the history of money and banking",
+  "nonce": "3bab093e4b58c16784fedb1f25af56f1",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "capital",
+      "fake": "The Riksbank has its head office in Gothenburg, the capital of Sweden.",
+      "truth": "The Riksbank has its head office in Stockholm, the capital of Sweden.",
+      "source": "https://en.wikipedia.org/wiki/Sveriges_Riksbank (infobox: 'Headquarters Brunkebergstorg 11, 103 37 Stockholm, Sweden') and https://en.wikipedia.org/wiki/Stockholm ('the capital and most populous city of Sweden'), read 2026-12-23"
+    }
+  ]
+}
