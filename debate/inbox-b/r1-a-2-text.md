@@ -1,0 +1,3 @@
+# The Federal Reserve
+
+The Federal Reserve is the central banking system of the United States. Before it, the country had two earlier banks with federal charters: the First Bank of the United States, chartered in 1791, and the Second Bank of the United States, chartered in 1816. The Second Bank failed to secure a new charter, and its federal charter ended in 1836. After the Panic of 1907, Congress created the National Monetary Commission in 1908 to study banking reform. President Woodrow Wilson signed the Federal Reserve Act on 23 December 1923. The act created twelve regional Federal Reserve Banks. The headquarters of the system is the Eccles Building in Washington, D.C.
