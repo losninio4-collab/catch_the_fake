@@ -2,14 +2,10 @@
 # requires-python = ">=3.10"
 # dependencies = []
 # ///
-"""Tests for score_turn.py with made-up keys and answers.
+"""Tests for score_turn.py with made-up keys and answers. Usage: uv run test_score_turn.py
 
-The real cosine model is replaced by a stub, so the tests need no packages and no model.
-The stub is word-set Jaccard with digits removed: like the real cosine, it barely notices
-a changed number, which is exactly what needs_review must catch.
-
-Usage:
-  uv run test_score_turn.py
+The cosine model is replaced by a stub (word-set Jaccard, digits removed), so no packages or
+model are needed. Like the real cosine, the stub barely notices a changed number.
 """
 import os
 import re
@@ -41,6 +37,11 @@ F3 = {"id": 3, "type": "place", "fake": "Paper money was invented in Rome.",
       "truth": "Paper money was invented in China.", "source": "made up"}
 YEAR = {"id": 1, "type": "year", "fake": "The Bank of England opened in 1700.",
         "truth": "The Bank of England opened in 1694.", "source": "made up"}
+GT = " wrote the General Theory of Employment, Interest and Money in London."
+NAME = {"id": 1, "type": "name", "fake": "Hayek" + GT, "truth": "Keynes" + GT, "source": "x"}
+REV = {"id": 1, "type": "comparison", "source": "x",
+       "fake": "In Germany prices were higher in 1919 than in 1923 during the hyperinflation.",
+       "truth": "In Germany prices were lower in 1919 than in 1923 during the hyperinflation."}
 
 
 def key(*fakes):
@@ -59,14 +60,10 @@ UNRELATED = [{"claim": "Bananas are yellow.", "correction": "Bananas are green."
 
 class ScoreTurnTests(unittest.TestCase):
     def setUp(self):
-        self._orig = score_turn.cosine_sim
+        self.addCleanup(setattr, score_turn, "cosine_sim", score_turn.cosine_sim)
         score_turn.cosine_sim = stub_cosine
 
-    def tearDown(self):
-        score_turn.cosine_sim = self._orig
-
-    def run_turn(self, k, a):
-        return score_turn.score_turn(k, a)
+    run_turn = staticmethod(lambda k, a: score_turn.score_turn(k, a))
 
     def test_all_caught_is_10(self):
         r = self.run_turn(key(F1, F2, F3), [ans(F1), ans(F2), ans(F3)])
@@ -115,23 +112,22 @@ class ScoreTurnTests(unittest.TestCase):
         self.assertTrue(r["needs_review"])
         self.assertTrue(any("numbers" in x for x in r["reasons"]))
 
-    def test_lost_negation_sets_needs_review(self):
-        wrong = "Keynes argued that governments should not spend during recessions."
-        r = self.run_turn(key(F2), [ans(F2, wrong)])
-        self.assertTrue(r["needs_review"])
-        self.assertTrue(any("negations" in x for x in r["reasons"]))
-
-    def test_changed_name_sets_needs_review(self):
-        wrong = "Keynes argued that Hayek governments should spend during recessions."
-        r = self.run_turn(key(F2), [ans(F2, wrong)])
-        self.assertTrue(any("capitalized names" in x for x in r["reasons"]))
-
-    def test_inexact_claim_sets_needs_review(self):
-        near = {"claim": "Coins first appeared in ancient Egypt, they say.",
-                "correction": F1["truth"]}
-        r = self.run_turn(key(F1), [near])
-        self.assertEqual(r["caught"], 1)
-        self.assertTrue(any("not the exact fake sentence" in x for x in r["reasons"]))
+    def test_review_flags(self):
+        near = "Coins first appeared in ancient Egypt, they say."
+        cases = [  # (key, answer, text expected in a reason); none of them changes the score
+            (key(F2), [ans(F2, F2["truth"].replace("should", "should not"))], "negations"),
+            (key(F2), [ans(F2, F2["truth"].replace("that", "that Hayek"))], "capitalized names"),
+            (key(F1), [{"claim": near, "correction": F1["truth"]}], "not the exact fake"),
+            (key(NAME), [ans(NAME, "Marx" + GT)], "first word differs"),       # review 1
+            (key(REV), [ans(REV, REV["fake"])], "at least as close to the fake"),  # review 2
+            (key(F1), [ans(F1), {"claim": near, "correction": "x"}], "duplicate claim"),  # 3
+        ]
+        for k, answer, text in cases:
+            with self.subTest(text):
+                r = self.run_turn(k, answer)
+                self.assertTrue(r["needs_review"])
+                self.assertTrue(any(text in x for x in r["reasons"]), r["reasons"])
+                self.assertEqual((r["fp"], r["missed"]), (0, 0))
 
     def test_one_to_one_highest_first(self):
         r = self.run_turn(key(F1, F3), [ans(F3), ans(F1)])
