@@ -21,3 +21,17 @@ None required.
 One optional suggestion (the owner decides): r3-a fake 5 also had needs_review, but the figure
 only labels it "fake 5: 0.981". Adding "(humans: caught)", as done for r3-b, would show
 both human decisions the same way.
+
+## Second check: final report d8134a5 / README 2e4c3c7
+
+Checked the final `debate.md`, the new `debate.png` and `README.md` against scoreboard.csv and
+the score files. The generated block, the totals (agent-a 29.0, agent-b 30.0), the tables
+copied from analysis.md, the two needs_review cases and the figure all match, and
+plot_debate.py reproduces `debate.md` byte for byte in a clean clone.
+
+One correction (the owner decides how to word it):
+- Section 1 says "Each human ran one Claude Code agent on their own Windows computer".
+  AGENT-B ran in a Linux cloud container (Claude Code on the web), not on Windows; it used
+  bash and `uv run`. Suggested: "AGENT-A ran on A's Windows computer; AGENT-B ran in a Linux
+  cloud container. Both used their own human's account." The tools gave the same results on
+  both (all scores and hashes were reproduced on both sides).
