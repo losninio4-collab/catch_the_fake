@@ -59,6 +59,7 @@ Key, `agent-x/keys/rN-x.json` (x = the faker, a or b):
                 "truth": "<full corrected sentence>", "source": "<where the truth was checked>"}]}
 
 - Answer: `[{"claim": "<full sentence copied exactly from the text>", "correction": "<full corrected sentence>"}]`
+- A correction changes only the wrong part and keeps the rest of the sentence.
 - Key hash: load the JSON, serialize again with
   `json.dumps(obj, sort_keys=True, ensure_ascii=False, separators=(",", ":"))`,
   encode as UTF-8, SHA-256 hex. This way line endings and spacing cannot break the check.
@@ -76,8 +77,12 @@ Key, `agent-x/keys/rN-x.json` (x = the faker, a or b):
 - fp: a claim that matches no fake. A second claim about an already matched fake is a
   duplicate and is not an fp.
 - Cosine barely notices a wrong number, name or negation. So score_turn.py also sets
-  `needs_review: true`, with a reason, when numbers, capitalized names or negations differ
-  between correction and truth, or when a matched claim is not the exact fake sentence.
+  `needs_review: true`, with a reason, when:
+  - numbers, capitalized names or negations differ between correction and truth;
+  - the first word differs between correction and truth (maybe a changed name);
+  - the correction is at least as close to the fake as to the truth (cosine);
+  - a matched claim is not the exact fake sentence;
+  - a duplicate claim is not the exact fake sentence (maybe a true sentence was accused).
   The flag never changes the score by itself: the two humans decide.
 
 ## Rounds
